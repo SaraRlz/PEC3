@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .btn-artesania {
+    @apply inline-flex items-center justify-center rounded-full bg-artesania-marron px-8 py-4 font-bold text-white shadow-lg transition hover:-translate-y-0.5 hover:opacity-95;
+  }
+
+  .titulo-display {
+    @apply font-serif font-bold leading-[0.9] tracking-[-0.06em];
+  }
+
+  .tarjeta-artesania {
+    @apply grid min-h-28 place-items-center overflow-hidden rounded-2xl border border-white/20 p-4 text-center shadow-md transition hover:-translate-y-0.5 md:min-h-36;
+  }
+
+  .formulario-artesania {
+    @apply flex w-full max-w-xl flex-col gap-5 rounded-3xl border border-artesania-texto/10 bg-white/70 p-6 shadow-xl backdrop-blur md:p-10;
+  }
+
+  .label-artesania {
+    @apply mb-2 block font-semibold tracking-tight;
+  }
+
+  .campo-artesania {
+    @apply w-full rounded-2xl border border-artesania-texto/15 bg-white/80 px-4 py-3 outline-none transition focus:border-artesania-marron focus:ring-4 focus:ring-artesania-marron/20;
+  }
+}
+
+@layer utilities {
+  .bg-cartel {
+    background:
+      radial-gradient(
+        circle at 15% 20%,
+        rgb(220 170 100 / 0.45),
+        transparent 26rem
+      ),
+      radial-gradient(
+        circle at 85% 75%,
+        rgb(138 90 59 / 0.22),
+        transparent 24rem
+      ),
+      linear-gradient(135deg, #f6efe7 0%, #eadcc7 100%);
+  }
+
+  .bg-contacto {
+    background:
+      radial-gradient(
+        circle at 80% 20%,
+        rgb(220 170 100 / 0.35),
+        transparent 22rem
+      ),
+      #f6efe7;
+  }
+}

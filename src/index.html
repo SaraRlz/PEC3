@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./assets/styles/tailwind-output.css" />
+    <link rel="stylesheet" href="./assets/styles/main.scss" />
+
+    <title>Artesanía Tradicional</title>
+  </head>
+
+  <body class="bg-artesania-fondo font-sans text-artesania-texto">
+    <include src="./views/header.html"></include>
+
+    <main
+      class="bg-cartel relative mx-auto grid max-w-[1400px] gap-10 overflow-hidden px-5 py-10 md:px-12 lg:min-h-[calc(100svh-5rem)] lg:grid-cols-[minmax(0,1fr)_minmax(20rem,32rem)] lg:items-center lg:py-20"
+    >
+      <section class="relative z-10 max-w-2xl justify-self-center">
+        <p
+          class="mb-6 text-sm font-bold uppercase tracking-[0.08em] text-artesania-acento md:text-lg"
+        >
+          12—14 junio · Ayuntamiento
+        </p>
+
+        <h1 class="titulo-display text-[clamp(4rem,14vw,9rem)]">
+          Artesanía<br />
+          Tradicional
+        </h1>
+
+        <p class="mt-8 max-w-xl pb-8 text-lg leading-relaxed md:text-2xl">
+          Jornadas dedicadas a la cerámica, el crochet, la costura y otros
+          oficios artesanales tradicionales de la ciudad.
+        </p>
+
+        <a class="btn-artesania" href="./contacto.html"> Ver programa </a>
+      </section>
+
+      <section
+        class="relative z-10 grid w-full max-w-lg grid-cols-2 gap-3 justify-self-center md:grid-cols-3"
+      >
+        <article class="tarjeta-artesania bg-artesania-marron">
+          <p
+            class="font-serif text-xl font-bold leading-tight text-white md:text-2xl"
+          >
+            Aprende a tejer
+          </p>
+        </article>
+
+        <include src="./views/card-crochet.html"></include>
+
+        <article class="tarjeta-artesania bg-artesania-marron">
+          <p
+            class="font-serif text-xl font-bold leading-tight text-white md:text-2xl"
+          >
+            Maneja el arte de la costura
+          </p>
+        </article>
+
+        <include src="./views/card-costura.html"></include>
+
+        <article class="tarjeta-artesania bg-artesania-verde">
+          <p
+            class="font-serif text-xl font-bold leading-tight text-white md:text-2xl"
+          >
+            Crea tus vasijas en el taller de cerámica
+          </p>
+        </article>
+
+        <include src="./views/card-ceramica.html"></include>
+
+        <article class="tarjeta-artesania bg-artesania-marron">
+          <p
+            class="font-serif text-xl font-bold leading-tight text-white md:text-2xl"
+          >
+            Descubre el bordado tradicional
+          </p>
+        </article>
+
+        <article class="tarjeta-artesania">
+          <picture>
+            <source
+              srcset="./assets/images/bordado.jpg?as=webp&width=640"
+              type="image/webp"
+            />
+            <img
+              class="h-full w-full object-cover"
+              src="./assets/images/bordado.jpg?width=640"
+              alt="Bordado artesanal hecho a mano"
+            />
+          </picture>
+        </article>
+
+        <article class="tarjeta-artesania bg-artesania-marron">
+          <p
+            class="font-serif text-xl font-bold leading-tight text-white md:text-2xl"
+          >
+            Comparte saberes hechos a mano
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <include src="./views/footer.html"></include>
+
+    <script type="module" src="./assets/scripts/main.js"></script>
+  </body>
+</html>

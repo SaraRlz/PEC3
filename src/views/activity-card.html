@@ -1,0 +1,21 @@
+<article
+  class="tarjeta-artesania <% if (type === 'featured') { %> bg-artesania-verde <% } else if (type === 'text') { %> bg-artesania-marron <% } %>"
+>
+  <% if (type === 'image') { %>
+  <picture class="h-full w-full">
+    <source
+      srcset="./assets/images/<%= image %>.jpg?as=webp&width=640"
+      type="image/webp"
+    />
+    <img
+      class="h-full w-full object-cover"
+      src="./assets/images/<%= image %>.jpg?width=640"
+      alt="<%= alt %>"
+    />
+  </picture>
+  <% } else { %>
+  <p class="font-serif text-xl font-bold leading-tight text-white md:text-2xl">
+    <%= text %>
+  </p>
+  <% } %>
+</article>

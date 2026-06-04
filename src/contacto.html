@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./assets/styles/tailwind-output.css" />
+    <link rel="stylesheet" href="./assets/styles/main.scss" />
+
+    <title>Contacto | Artesanía Tradicional</title>
+  </head>
+
+  <body class="bg-artesania-fondo font-sans text-artesania-texto">
+    <include src="./views/header.html"></include>
+
+    <main
+      class="bg-contacto mx-auto max-w-[1400px] px-5 py-10 md:px-12 lg:py-20"
+    >
+      <section
+        class="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[minmax(18rem,34rem)_minmax(18rem,30rem)] lg:gap-20"
+      >
+        <div>
+          <p
+            class="mb-4 text-sm font-bold uppercase tracking-[0.08em] text-artesania-acento"
+          >
+            Participa en las jornadas
+          </p>
+          <h1 class="titulo-display text-[clamp(3.5rem,10vw,7rem)]">
+            Reserva tu plaza
+          </h1>
+          <p class="mt-6 text-lg leading-8 md:text-xl">
+            Escríbenos para inscribirte en los talleres de cerámica, crochet,
+            costura o bordado. Te confirmaremos la disponibilidad por correo.
+          </p>
+
+          <div
+            class="mt-8 rounded-2xl border border-artesania-texto/10 bg-white/50 p-5"
+          >
+            Las plazas son limitadas y se asignan por orden de inscripción.
+          </div>
+        </div>
+
+        <form
+          class="formulario-artesania"
+          name="inscripcion"
+          method="POST"
+          data-netlify="true"
+        >
+          <input type="hidden" name="form-name" value="inscripcion" />
+
+          <include src="./views/field-nombre.html"></include>
+          <include src="./views/field-email.html"></include>
+
+          <div>
+            <label class="label-artesania" for="taller"
+              >Taller de interés</label
+            >
+            <select class="campo-artesania" id="taller" name="taller" required>
+              <option value="">Selecciona una opción</option>
+              <option value="ceramica">Cerámica</option>
+              <option value="crochet">Crochet</option>
+              <option value="costura">Costura</option>
+              <option value="bordado">Bordado</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="label-artesania text-center" for="mensaje"
+              >Mensaje</label
+            >
+            <textarea
+              class="campo-artesania min-h-40 resize-y"
+              id="mensaje"
+              name="mensaje"
+              rows="5"
+              placeholder="Cuéntanos si vienes con acompañantes o tienes alguna duda."
+            ></textarea>
+          </div>
+
+          <button class="btn-artesania w-full" type="submit">
+            Enviar inscripción
+          </button>
+        </form>
+      </section>
+
+      <section class="mx-auto mt-16 max-w-4xl lg:mt-24">
+        <h2 class="titulo-display mb-8 text-[clamp(2.5rem,7vw,4.5rem)]">
+          Preguntas frecuentes
+        </h2>
+
+        <div class="space-y-4">
+          <include src="./views/faq-gratis.html"></include>
+          <include src="./views/faq-experiencia.html"></include>
+          <include src="./views/faq-familias.html"></include>
+        </div>
+      </section>
+    </main>
+
+    <include src="./views/footer.html"></include>
+
+    <script type="module" src="./assets/scripts/main.js"></script>
+  </body>
+</html>
